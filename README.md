@@ -1,11 +1,12 @@
 # Extended Dark Object Microlensing Constraint Calculator
+
 Computes upper limits on the dark-matter fraction $f_{\mathrm{EDO}}$ in extended dark objects (EDOs) of a given mass profile (e.g. boson stars, ultra-compact minihalos, NFW or self-similar subhalos, uniform spheres, or point lenses) from gravitational microlensing survey data.
 
-**Usage:** Run the code cell below and answer the prompts. Pressing Enter accepts the default shown, which corresponds to an OGLE-IV/LMC configuration.
+**Usage:** Run the code cell below and answer the prompts. Pressing Enter accepts the default shown. Many defaults (efficiency, background, LMC halo, exposures) come from the OGLE LMC analysis.
 
 ## Workflow
 
-0. **Statistical method:** (L) unbinned Poisson likelihood using the observed event timescales and a background model, with a frequentist ($\Delta\,2\ln\mathcal{L}=5.991$) or Bayesian (flat prior $f\in[0,10]$) 95% limit; (P) Poisson upper limit with zero background; (B) binned likelihood-ratio deviance against a binned foreground.
+0. **Statistical method:** (L) unbinned Poisson likelihood using the observed event timescales and a background model, with a frequentist (likelihood-ratio threshold $\chi^2_2$ quantile, e.g. 5.991 at 95%) or Bayesian (flat prior $f\in[0,10]$) limit, at a confidence level you choose; (P) Poisson upper limit with zero background; (B) binned likelihood-ratio deviance against a binned foreground.
 1. **EDO mass profile:** Built-in profile(s) or a custom $\rho(r)$, and one or more values of $R_{90}$ (radius enclosing 90% of the mass).
 2. **Survey geometry:** Source fields $(D_S, l, b, N_\star)$ and exposure, entered as a table or read in bulk from a star-count file plus per-field efficiency files (optionally split into long- and short-baseline populations).
 3. **Halos:** Milky-Way lens halo models S, B, C of Green (2017), or U which is a user-defined density (cored, cuspy, NFW, the contracted NFW of Cautun et al. 2020, or a custom expression) with a Maxwellian velocity distribution. Optionally, also the source's own halo.
