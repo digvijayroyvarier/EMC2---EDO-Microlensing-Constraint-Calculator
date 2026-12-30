@@ -2,6 +2,8 @@
 
 Computes upper limits on the dark-matter fraction $f_{\mathrm{EDO}}$ in extended dark objects (EDOs) of a given mass profile (e.g. boson stars, ultra-compact minihalos, NFW or self-similar subhalos, uniform spheres, or point lenses) from gravitational microlensing survey data.
 
+"All versions" Zenodo DOI: 10.5281/zenodo.25780635
+
 **Usage:** Run the code cell below and answer the prompts. Pressing Enter accepts the default shown. Many defaults (efficiency, background, LMC halo, exposures) come from the OGLE LMC analysis.
 
 ## Workflow
