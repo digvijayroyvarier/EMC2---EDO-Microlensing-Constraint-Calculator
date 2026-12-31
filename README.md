@@ -33,3 +33,22 @@ The tool then tabulates the threshold impact parameter $u_T(\tau_M)$ for each pr
 
 Croon, McKeen & Raj (2020), arXiv:2002.08962 · Mróz et al. (2024), Nature, arXiv:2403.02386 · Mróz et al. (2024), ApJS 273, 4, arXiv:2403.02398 · Green (2017), arXiv:1705.10818 · Cautun et al. (2020), MNRAS · Evans (1993, 1994) · Alcock et al. (1995), ApJ 449, 28 · Niikura et al. (2019)
 
+## Citation
+
+If you use this code in your work, please cite the accompanying paper:
+
+> D. Croon and D. Roy Varier, *Galactic microlensing constraints on extended dark objects* (2026), [arXiv:2612.48078](https://arxiv.org/abs/2612.48078)
+
+```bibtex
+@article{Croon:2026emc2,
+    author        = "Croon, Djuna and Roy Varier, Digvijay",
+    title         = "{Galactic microlensing constraints on extended dark objects}",
+    eprint        = "2612.48078",
+    archivePrefix = "arXiv",
+    primaryClass  = "hep-ph",
+    year          = "2026"
+}
+```
+
+To help others reproduce your results, please also state which version of the code you used, with its [Zenodo DOI](https://doi.org/10.5281/zenodo.25780635).
+
